@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>代理商 OpenAPI 能力包目录</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;background:#f4f5f8;color:#2b2b3a;line-height:1.6}
+.wrap{max-width:1280px;margin:0 auto;padding:28px 20px 60px}
+.hero{background:#5B4B8A;border-radius:16px;padding:32px 36px;color:#fff;margin-bottom:24px}
+.hero h1{font-size:26px;font-weight:700;margin-bottom:8px}
+.hero p{font-size:14px;opacity:.9}
+.hero .stats{display:flex;gap:32px;margin-top:20px;flex-wrap:wrap}
+.hero .stat{}
+.hero .stat .num{font-size:28px;font-weight:700}
+.hero .stat .lbl{font-size:12px;opacity:.85}
+.tip{background:#EDE9F5;border-left:4px solid #5B4B8A;border-radius:8px;padding:12px 18px;font-size:13px;color:#5B4B8A;margin-bottom:24px}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.card{background:#fff;border-radius:14px;box-shadow:0 2px 12px rgba(60,50,100,.06);overflow:hidden;display:flex;flex-direction:column;transition:transform .15s,box-shadow .15s}
+.card:hover{transform:translateY(-3px);box-shadow:0 8px 24px rgba(60,50,100,.12)}
+.card-head{display:flex;align-items:center;gap:14px;padding:18px 20px;background:#faf9fc;border-bottom:1px solid #eee}
+.pkg-badge{background:#5B4B8A;color:#fff;font-weight:700;font-size:15px;width:42px;height:42px;border-radius:10px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.pkg-title{flex:1;min-width:0}
+.pkg-name{font-size:16px;font-weight:700;color:#2b2b3a}
+.pkg-slogan{font-size:12px;color:#888;margin-top:2px}
+.api-count{text-align:center;color:#5B4B8A;font-weight:700;font-size:22px;flex-shrink:0}
+.api-count span{display:block;font-size:11px;color:#aaa;font-weight:400}
+.card-body{padding:16px 20px 20px;flex:1}
+.block{margin-bottom:14px}
+.block:last-child{margin-bottom:0}
+.block-label{font-size:12px;font-weight:700;color:#5B4B8A;margin-bottom:5px;display:inline-block;padding:2px 10px;background:#EDE9F5;border-radius:5px}
+.desc{font-size:13.5px;color:#444}
+.scene{font-size:13px;color:#666;font-style:normal}
+.api-list{list-style:none;display:flex;flex-wrap:wrap;gap:7px;margin-top:4px}
+.api-list li{background:#f2f2f6;border:1px solid #e6e6ee;border-radius:6px;padding:4px 10px;font-size:12.5px;color:#3a3a4a}
+.base{margin-top:28px;background:#fff;border-radius:14px;padding:22px 24px;box-shadow:0 2px 12px rgba(60,50,100,.06)}
+.base h2{font-size:17px;color:#5B4B8A;margin-bottom:6px}
+.base .base-sub{font-size:12.5px;color:#999;margin-bottom:14px}
+.base-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.base-item{background:#faf9fc;border-radius:8px;padding:10px 14px;border:1px solid #eee}
+.base-item b{font-size:13.5px;color:#2b2b3a}
+.base-item span{display:block;font-size:12px;color:#888;margin-top:2px}
+.foot{text-align:center;color:#aaa;font-size:12px;margin-top:30px}
+@media(max-width:820px){.grid{grid-template-columns:1fr}.base-grid{grid-template-columns:1fr}.hero .stats{gap:20px}}
+</style></head>
+<body><div class="wrap">
+  <div class="hero">
+    <h1>🔌 代理商 OpenAPI 能力包目录</h1>
+    <p>本轮可外开接口按业务能力打包，供代理商了解各能力包价值与接口构成</p>
+    <div class="stats">
+      <div class="stat"><div class="num">17</div><div class="lbl">能力包</div></div>
+      <div class="stat"><div class="num">85</div><div class="lbl">可外开接口</div></div>
+      <div class="stat"><div class="num">4</div><div class="lbl">必开基础接口</div></div>
+    </div>
+  </div>
+  <div class="tip">💡 本轮外开的均为「读 / 查询」类接口，暂不放开创建 / 修改 / 删除等写操作。每个能力包可整包开通，名额有限，建议代理商结合自身场景选择最需要的 1-2 个包。</div>
+  <div class="grid">
+    <div class="card">
+      <div class="card-head">
+        <div class="pkg-badge">P1</div>
+        <div class="pkg-title">
+          <div class="pkg-name">📊 离线报表-核心层级</div>
+          <div class="pkg-slogan">账户/计划/单元/创意 四大核心层级 T+1 离线报表</div>
+        </div>
+        <div class="api-count">7<span>个接口</span></div>
+      </div>
+      <div class="card-body">
+        <div class="block">
+          <div class="block-label">业务能力</div>
+          <p class="desc">把广告投放最核心的四个层级（账户→计划→单元→创意）的历史效果数据（消耗、曝光、点击、转化等）批量同步进代理商自己的 BI / 报表系统，是搭建自有数据看板的基础底座。</p>
+        </div>
+        <div class="block">
+          <div class="block-label">典型场景</div>
+          <p class="scene">每日定时拉取昨日各层级投放数据，自动生成客户日报 / 周报，替代人工从后台导 Excel。</p>
+        </div>
+        <div class="block">
+          <div class="block-label">包含接口</div>
+          <ul class="api-list"><li>账户层级离线报表数据</li><li>计划层级离线报表数据</li><li>单元层级离线报表数据</li><li>创意层级离线报表数据</li><li>账户层级离线报表</li><li>计划层级离线报表</li><li>创意层级离线报表</li></ul>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-head">
+        <div class="pkg-badge">P2</div>
+        <div class="pkg-title">
+          <div class="pkg-name">📑 离线报表-细分维度</div>
+          <div class="pkg-slogan">关键词/搜索词/笔记/SPU/商品 等细分维度离线报表</div>
+        </div>
+        <div class="api-count">7<span>个接口</span></div>
+      </div>
+      <div class="card-body">
+        <div class="block">
+          <div class="block-label">业务能力</div>
+          <p class="desc">在核心层级之外，提供更细颗粒度的效果数据：关键词、搜索词、笔记、SPU、商品层级。用于深挖「哪个词、哪篇笔记、哪个货品」在真正带来转化，支撑精细化归因。</p>
+        </div>
+        <div class="block">
+          <div class="block-label">典型场景</div>
+          <p class="scene">分析哪些搜索词转化最好用于拓词；定位高效/低效笔记做内容优化；SPU/商品维度做货品盘点。</p>
+        </div>
+        <div class="block">
+          <div class="block-label">包含接口</div>
+          <ul class="api-list"><li>关键词层级离线报表数据</li><li>关键词层级离线报表</li><li>搜索词层级离线报表数据</li><li>笔记层级离线报表数据</li><li>笔记层级离线报表</li><li>SPU层级离线报表数据</li><li>商品层级离线报表</li></ul>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-head">
+        <div class="pkg-badge">P3</div>
+        <div class="pkg-title">
+          <div class="pkg-name">🎬 离线报表-直播/人群</div>
+          <div class="pkg-slogan">直播间层级 + 人群包效果报表</div>
+        </div>
+        <div class="api-count">3<span>个接口</span></div>
+      </div>
+      <div class="card-body">
+        <div class="block">
+          <div class="block-label">业务能力</div>
+          <p class="desc">覆盖直播场景与人群资产两类特殊维度的离线效果数据。直播间层级看单场直播的投放效果；人群包报表看不同定向人群的转化表现（含 V1/V2 两版）。</p>
+        </div>
+        <div class="block">
+          <div class="block-label">典型场景</div>
+          <p class="scene">直播代运营复盘单场 ROI；评估各人群包投放效率，优化人群定向策略。</p>
+        </div>
+        <div class="block">
+          <div class="block-label">包含接口</div>
+          <ul class="api-list"><li>直播间层级离线报表</li><li>人群包报表</li><li>人群包报表 V2</li></ul>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-head">
+        <div class="pkg-badge">P4</div>
+        <div class="pkg-title">
+          <div class="pkg-name">⚡ 实时数据-核心层级</div>
+          <div class="pkg-slogan">账户/计划/单元/创意/广告组 分钟级实时数据</div>
+        </div>
+        <div class="api-count">6<span>个接口</span></div>
+      </div>
+      <div class="card-body">
+        <div class="block">
+          <div class="block-label">业务能力</div>
+          <p class="desc">提供当天投放的实时（分钟级）数据，让代理商能在盘中就监控到消耗、转化的异常波动，而不用等到 T+1 离线报表。含 AI 智能笔记详情，辅助内容诊断。</p>
+        </div>
+        <div class="block">
+          <div class="block-label">典型场景</div>
+          <p class="scene">搭建实时投放监控大盘；预算跑超 / 转化骤降时第一时间告警；盘中及时调优。</p>
+        </div>
+        <div class="block">
+          <div class="block-label">包含接口</div>
+          <ul class="api-list"><li>账户层级实时数据</li><li>计划层级实时数据</li><li>获取单元层级实时报表</li><li>创意层级实时数据</li><li>广告组层级实时数据</li><li>AI 智能笔记详情接口</li></ul>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-head">
+        <div class="pkg-badge">P5</div>
+        <div class="pkg-title">
+          <div class="pkg-name">⏱️ 实时数据-细分+小时</div>
+          <div class="pkg-slogan">关键词/定向层级实时 + 小时粒度数据</div>
+        </div>
+        <div class="api-count">5<span>个接口</span></div>
+      </div>
+      <div class="card-body">
+        <div class="block">
+          <div class="block-label">业务能力</div>
+          <p class="desc">在实时数据基础上补充关键词、定向层级的实时表现，以及账户/计划/创意的小时粒度数据，用于做更精细的分时段监控与波动分析。</p>
+        </div>
+        <div class="block">
+          <div class="block-label">典型场景</div>
+          <p class="scene">分析一天中各时段的转化效率，优化投放时段；监控关键词实时消耗与效果。</p>
+        </div>
+        <div class="block">
+          <div class="block-label">包含接口</div>
+          <ul class="api-list"><li>获取关键词层级实时报表</li><li>定向层级实时数据</li><li>账户层级小时数据</li><li>计划层级小时数据</li><li>创意层级小时数据</li></ul>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-head">
+        <div class="pkg-badge">P6</div>
+        <div class="pkg-title">
+          <div class="pkg-name">💰 账户资金监控</div>
+          <div class="pkg-slogan">余额/流水/日预算 全维度资金查询</div>
+        </div>
+        <div class="api-count">7<span>个接口</span></div>
+      </div>
+      <div class="card-body">
+        <div class="block">
+          <div class="block-label">业务能力</div>
+          <p class="desc">代理商管理大量客户账户时最刚需的能力：自动查询各账户余额、日预算余额、账户/计划流水，以及代理商主子账号余额。用于资金监控、余额预警、财务对账。</p>
+        </div>
+        <div class="block">
+          <div class="block-label">典型场景</div>
+          <p class="scene">自动盯所有客户账户余额，低于阈值自动预警提醒充值；月末批量拉流水做对账。</p>
+        </div>
+        <div class="block">
+          <div class="block-label">包含接口</div>
+          <ul class="api-list"><li>获取账户余额接口</li><li>获取账户日预算余额接口</li><li>获取账户流水接口</li><li>获取计划流水接口</li><li>代理商主子账号余额查询</li><li>余额查询接口</li><li>资金流水查询</li></ul>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-head">
+        <div class="pkg-badge">P7</div>
+        <div class="pkg-title">
+          <div class="pkg-name">🔄 资金操作（转账）</div>
+          <div class="pkg-slogan">代理商转账 + 转账结果查询</div>
+        </div>
+        <div class="api-count">3<span>个接口</span></div>
+      </div>
+      <div class="card-body">
+        <div class="block">
+          <div class="block-label">业务能力</div>
+          <p class="desc">代理商侧的资金操作能力：发起转账、查询转账结果、获取资产事件。属于写操作，直接涉及资金流动，开通需重点评估权限与风控。</p>
+        </div>
+        <div class="block">
+          <div class="block-label">典型场景</div>
+          <p class="scene">代理商为客户账户批量充值 / 划拨；程序化管理多账户资金分配。</p>
+        </div>
+        <div class="block">
+          <div class="block-label">包含接口</div>
+          <ul class="api-list"><li>转账接口</li><li>查询转账结果接口</li><li>资产事件获取</li></ul>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-head">
+        <div class="pkg-badge">P8</div>
+        <div class="pkg-title">
+          <div class="pkg-name">🔑 优化工具-关键词/词包</div>
+          <div class="pkg-slogan">拓词/词包推荐/匹配词库 查询</div>
+        </div>
+        <div class="api-count">5<span>个接口</span></div>
+      </div>
+      <div class="card-body">
+        <div class="block">
+          <div class="block-label">业务能力</div>
+          <p class="desc">投放优化的关键词侧工具集：以词推词拓展关键词、词包推荐、匹配词库查询、关键词信息与否词列表查询。帮助代理商做自动化跑词、扩量。</p>
+        </div>
+        <div class="block">
+          <div class="block-label">典型场景</div>
+          <p class="scene">自动化拓词扩大流量池；批量查询关键词匹配情况优化出价；跑词工具集成。</p>
+        </div>
+        <div class="block">
+          <div class="block-label">包含接口</div>
+          <ul class="api-list"><li>定向推词-以词推词</li><li>词包推荐</li><li>获取关键词匹配词库信息</li><li>获取关键词信息</li><li>查询否定词列表</li></ul>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-head">
+        <div class="pkg-badge">P9</div>
+        <div class="pkg-title">
+          <div class="pkg-name">🎯 优化工具-定向查询</div>
+          <div class="pkg-slogan">定向包 + 定向信息查询</div>
+        </div>
+        <div class="api-count">3<span>个接口</span></div>
+      </div>
+      <div class="card-body">
+        <div class="block">
+          <div class="block-label">业务能力</div>
+          <p class="desc">投放优化的定向侧工具：查询定向信息、定向包列表、定向包关联单元情况。用于盘点现有定向配置、复用优质定向包。</p>
+        </div>
+        <div class="block">
+          <div class="block-label">典型场景</div>
+          <p class="scene">盘点账户下所有定向包配置；分析哪些定向包关联了哪些单元，做定向策略优化。</p>
+        </div>
+        <div class="block">
+          <div class="block-label">包含接口</div>
+          <ul class="api-list"><li>获取定向信息</li><li>获取定向包列表</li><li>定向包关联单元</li></ul>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-head">
+        <div class="pkg-badge">P10</div>
+        <div class="pkg-title">
+          <div class="pkg-name">📝 素材查询-笔记/直达链接</div>
+          <div class="pkg-slogan">笔记列表/ID + 直达链接查询</div>
+        </div>
+        <div class="api-count">3<span>个接口</span></div>
+      </div>
+      <div class="card-body">
+        <div class="block">
+          <div class="block-label">业务能力</div>
+          <p class="desc">素材资产的笔记侧查询：获取笔记列表、笔记 ID、直达链接。用于代理商盘点在投笔记、批量管理素材资产。</p>
+        </div>
+        <div class="block">
+          <div class="block-label">典型场景</div>
+          <p class="scene">批量拉取账户下所有在投笔记做素材库管理；查询直达链接用于投放监测。</p>
+        </div>
+        <div class="block">
+          <div class="block-label">包含接口</div>
+          <ul class="api-list"><li>获取笔记列表</li><li>获取笔记ID</li><li>获取直达链接</li></ul>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-head">
+        <div class="pkg-badge">P11</div>
+        <div class="pkg-title">
+          <div class="pkg-name">🛍️ 素材查询-商品/评论/资质</div>
+          <div class="pkg-slogan">SPU/商品/物料/评论/资质 查询</div>
+        </div>
+        <div class="api-count">6<span>个接口</span></div>
+      </div>
+      <div class="card-body">
+        <div class="block">
+          <div class="block-label">业务能力</div>
+          <p class="desc">素材资产的货品与物料侧查询：SPU 列表、行业商品、创意标题图片、广告素材评论、资质列表。用于货品盘点、素材内容分析、评论舆情监控。</p>
+        </div>
+        <div class="block">
+          <div class="block-label">典型场景</div>
+          <p class="scene">盘点账户可投 SPU；拉取创意物料做素材库；监控广告评论区舆情。</p>
+        </div>
+        <div class="block">
+          <div class="block-label">包含接口</div>
+          <ul class="api-list"><li>获取spu列表</li><li>SPU查询接口</li><li>获取行业商品列表</li><li>创意标题和图片信息</li><li>获取广告素材评论</li><li>获取资质列表</li></ul>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-head">
+        <div class="pkg-badge">P12</div>
+        <div class="pkg-title">
+          <div class="pkg-name">🏬 素材查询-门店/组件/表单</div>
+          <div class="pkg-slogan">门店/组件/落地页表单 查询</div>
+        </div>
+        <div class="api-count">4<span>个接口</span></div>
+      </div>
+      <div class="card-body">
+        <div class="block">
+          <div class="block-label">业务能力</div>
+          <p class="desc">本地生活与线索场景的素材查询：门店信息、笔记底栏门店组件、评论组件、落地页表单。用于本地商家投放盘点、线索表单数据获取。</p>
+        </div>
+        <div class="block">
+          <div class="block-label">典型场景</div>
+          <p class="scene">本地生活代理盘点门店组件配置；线索客户获取落地页表单提交数据。</p>
+        </div>
+        <div class="block">
+          <div class="block-label">包含接口</div>
+          <ul class="api-list"><li>门店信息列表</li><li>笔记底栏门店组件查询接口</li><li>评论组件查询接口</li><li>落地页表单查询</li></ul>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-head">
+        <div class="pkg-badge">P13</div>
+        <div class="pkg-title">
+          <div class="pkg-name">🔗 投后归因/转化</div>
+          <div class="pkg-slogan">投后数据/下单明细/订单 查询</div>
+        </div>
+        <div class="api-count">4<span>个接口</span></div>
+      </div>
+      <div class="card-body">
+        <div class="block">
+          <div class="block-label">业务能力</div>
+          <p class="desc">打通投放到成交的归因链路：投后数据、下单账户明细、订单查询、跨域项目查询。用于代理商做深度效果归因、转化回传、ROI 核算。</p>
+        </div>
+        <div class="block">
+          <div class="block-label">典型场景</div>
+          <p class="scene">把投放数据与实际成交订单打通做归因；回传转化数据优化模型；核算真实 ROI。</p>
+        </div>
+        <div class="block">
+          <div class="block-label">包含接口</div>
+          <ul class="api-list"><li>获取投后数据</li><li>下单账户明细接口</li><li>订单查询接口</li><li>跨域项目查询接口</li></ul>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-head">
+        <div class="pkg-badge">P14</div>
+        <div class="pkg-title">
+          <div class="pkg-name">🚀 简单投专属</div>
+          <div class="pkg-slogan">简单投 计划/笔记/标的/关键词 数据</div>
+        </div>
+        <div class="api-count">7<span>个接口</span></div>
+      </div>
+      <div class="card-body">
+        <div class="block">
+          <div class="block-label">业务能力</div>
+          <p class="desc">面向「简单投」这一轻量投放产品的专属数据能力，覆盖计划、笔记、标的、关键词各层级的实时数据与报表。服务于使用简单投的中小客户代运营。</p>
+        </div>
+        <div class="block">
+          <div class="block-label">典型场景</div>
+          <p class="scene">简单投客户的效果监控与报表；批量管理简单投标的与投放效果。</p>
+        </div>
+        <div class="block">
+          <div class="block-label">包含接口</div>
+          <ul class="api-list"><li>简单投计划层级实时数据</li><li>简单投笔记层级实时数据</li><li>简单投标的层级实时数据</li><li>简单投关键词层级实时数据</li><li>简单投计划报表</li><li>简单投笔记报表</li><li>简单投标的报表</li></ul>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-head">
+        <div class="pkg-badge">P15</div>
+        <div class="pkg-title">
+          <div class="pkg-name">🔍 投放结构查询（只读）</div>
+          <div class="pkg-slogan">账户/计划/单元/创意/广告组 结构盘点</div>
+        </div>
+        <div class="api-count">7<span>个接口</span></div>
+      </div>
+      <div class="card-body">
+        <div class="block">
+          <div class="block-label">业务能力</div>
+          <p class="desc">只读的投放结构查询能力：查询计划、单元列表、创意、广告组，以及名称重复校验、历史操作记录。用于代理商巡检账户结构、复盘操作历史，不涉及任何改动。</p>
+        </div>
+        <div class="block">
+          <div class="block-label">典型场景</div>
+          <p class="scene">巡检客户账户投放结构是否规范；查历史操作记录做问题回溯；批量盘点计划单元。</p>
+        </div>
+        <div class="block">
+          <div class="block-label">包含接口</div>
+          <ul class="api-list"><li>查询计划</li><li>获取单元列表接口</li><li>创意查询</li><li>查询广告组列表</li><li>计划单元名称重复性校验</li><li>历史操作记录</li><li>批量查询简单投标的ID</li></ul>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-head">
+        <div class="pkg-badge">P16</div>
+        <div class="pkg-title">
+          <div class="pkg-name">🏭 行业与生态资源</div>
+          <div class="pkg-slogan">行业类目/品牌/博主/剧集/应用 查询</div>
+        </div>
+        <div class="api-count">6<span>个接口</span></div>
+      </div>
+      <div class="card-body">
+        <div class="block">
+          <div class="block-label">业务能力</div>
+          <p class="desc">平台生态资源的查询能力：全行业类目及属性、品牌查询、博主报价、可投剧集、移动应用列表。用于代理商做行业选品、博主选择、投放资源盘点。</p>
+        </div>
+        <div class="block">
+          <div class="block-label">典型场景</div>
+          <p class="scene">查询行业类目做选品参考；获取博主报价做达人合作决策；盘点可投剧集与应用。</p>
+        </div>
+        <div class="block">
+          <div class="block-label">包含接口</div>
+          <ul class="api-list"><li>获取全行业类目接口</li><li>获取行业类目属性</li><li>品牌查询接口</li><li>获取博主报价</li><li>可投剧集列表</li><li>获取移动应用列表</li></ul>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-head">
+        <div class="pkg-badge">P17</div>
+        <div class="pkg-title">
+          <div class="pkg-name">📱 小程序/生态位</div>
+          <div class="pkg-slogan">微信/红书 小程序、小游戏 查询</div>
+        </div>
+        <div class="api-count">2<span>个接口</span></div>
+      </div>
+      <div class="card-body">
+        <div class="block">
+          <div class="block-label">业务能力</div>
+          <p class="desc">小程序生态位资源查询：微信小程序/小游戏列表、红书小程序列表。服务于以小程序为落地承接的投放场景。</p>
+        </div>
+        <div class="block">
+          <div class="block-label">典型场景</div>
+          <p class="scene">小程序投放客户盘点可投小程序资源；配置小程序落地承接。</p>
+        </div>
+        <div class="block">
+          <div class="block-label">包含接口</div>
+          <ul class="api-list"><li>获取微信小程序/小游戏列表</li><li>获取红书小程序列表</li></ul>
+        </div>
+      </div>
+    </div></div>
+  <div class="base">
+    <h2>🔧 基础 / 必开接口</h2>
+    <div class="base-sub">以下接口为调用任何能力包的前置基础，默认开通，不占外开名额。</div>
+    <div class="base-grid"><div class="base-item"><b>获取Token</b><span>调用任何接口前先换取访问令牌</span></div><div class="base-item"><b>刷新token</b><span>令牌过期后刷新，维持长连接</span></div><div class="base-item"><b>获取代理商子账号列表</b><span>获取代理商名下所有子账号，是多账户批量操作的入口</span></div><div class="base-item"><b>白名单查询</b><span>查询当前可调用的接口白名单</span></div></div>
+  </div>
+  <div class="foot">生成时间 2026-07-01 07:33 · 共 17 个能力包 / 85 个可外开接口 · 数据平台部</div>
+</div></body></html>
